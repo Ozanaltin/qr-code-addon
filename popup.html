@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>URL to QR Code</title>
+  <style>
+    #qr-code {
+      width: 100%;
+      height: auto;
+      margin: 20px 0;
+    }
+    button {
+      display: block;
+      margin: 10px auto;
+    }
+  </style>
+</head>
+<body>
+<div id="content">
+  <canvas id="qr-code"></canvas>
+  <button id="save-button">Save QR Code</button>
+</div>
+<!-- Log the loading of the QRious library -->
+<script>
+  console.log('Loading qrious.min.js');
+</script>
+<!-- Include QRious library for generating QR codes -->
+<script src="qrious.min.js"></script>
+<script>
+  console.log('qrious.min.js loaded');
+  console.log('Loading popup.js');
+</script>
+<!-- Include the main script for the popup -->
+<script src="popup.js"></script>
+<script>
+  console.log('popup.js loaded');
+</script>
+</body>
+</html>
