@@ -18,4 +18,10 @@ This browser add-on allows users to convert any entered URL into a QR code. It p
 1. Clone the repository to your local machine:
    ```bash
    git clone https://github.com/Ozanaltin/qr-code-addon.git
+   ```
 
+## Support this project
+
+If the QR Code Add-on helped you, you can support my work with an optional tip.
+
+[☕ Buy me a coffee](https://buymeacoffee.com/ozanaltin)
